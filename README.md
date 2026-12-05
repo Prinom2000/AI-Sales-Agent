@@ -1,4 +1,5 @@
 # AI-Sales-Agent
+<img width="1630" height="721" alt="image" src="https://github.com/user-attachments/assets/bfea2895-0611-42bb-80c9-d21de3874d7e" />
 
 An AI-powered sales assistant built with **n8n** and **OpenAI** that talks to customers on Facebook Messenger in Bangla, answers product questions, takes orders, and handles cancellation, return and complaint requests, all automatically.
 
