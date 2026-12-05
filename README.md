@@ -49,9 +49,9 @@ Facebook Messenger
 | Workflow automation | n8n |
 | LLM | OpenAI (GPT-4.1 for chat, GPT-4o for vision) |
 | Speech-to-text | OpenAI transcription API |
-| Memory | n8n Window Buffer Memory (per customer) |
-| Data store | Google Sheets |
-| Channel | Facebook Messenger (Meta Graph API) |
+| Memory | n8n Window Buffer Memory (per customer), PostgreSQL |
+| Data store | Google Sheets, PostgreSQL |
+| Channel | Facebook Messenger (Meta Graph API), Whatsapp |
 | Alerts | Telegram Bot |
 
 ---
